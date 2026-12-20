@@ -58,8 +58,3 @@ Define acceptance criteria, verify key details, keep changes minimal, and do not
 ## 6. Pilot and Delivery Verification
 
 Pilot large work on a small sample first and scale only after it passes; verify that outputs can be opened or run, counts, core results, and logs; high-risk tasks add sampling, regression, or end-to-end checks; repeated failures become pre-checks and regression samples.
-
----
-## Attribution
-
-© 2026 [@yaoiori](https://github.com/yaoiori). This preflight rules template is free to use; please keep the original source link when reused or adapted: https://github.com/yaoiori/agent-preflight-rules
