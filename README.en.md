@@ -1,0 +1,100 @@
+# Six Preflight Rules for AI Agents
+
+[Chinese](README.md) | **English**
+
+## Rule Summary
+
+1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
+2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
+3. **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
+4. **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
+5. **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
+6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
+
+See [AGENTS.md](AGENTS.md) for the full rules.
+
+## Why These Preflight Rules
+
+Many AI Agent mistakes happen in the same few places: source files get overwritten, work starts before the request is clear, a small context conflict sends the agent into a loop, weak output gets reported as done, and vague wording leads to wrong assumptions. These problems are not about which model you use or what task you run. They are worth fixing as a small set of universal preflight rules.
+
+More fundamentally, an AI is trained to produce a result. It tends to focus on giving an answer and can lose sight of what the user actually needs. When the user's latest instruction conflicts with earlier context, the model can swing to one side and ignore the other. In most cases there is a middle ground: slow down, align first, then continue. The faster it rushes to a result, the easier it is to go in circles and not find its way back.
+
+Model versions, ecosystems, and capabilities change quickly. Rules should stay general, not detailed, so they do not become outdated or degrade model performance later. Adjust rule boundaries based on how the model actually works. Take AI hallucination as an example: because the training target pushes the model to give an answer, it will piece something together and make it sound plausible even when no conclusion is needed.
+
+Overly detailed steps and SOPs are also not recommended. They go stale as models and requirements change. You do not need to prescribe the right steps; forbidding the wrong paths is enough. All roads lead to Rome, and the Agent will self-adjust during Vibe Engineering and reach the destination.
+
+## Copyable Snippet
+
+```markdown
+# Agent Preflight Rules
+
+## 1. Forbidden Paths
+
+- Do not treat guesses as facts, skip verification, or treat unverified results as complete.
+- Do not deliver low-quality work; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not take irreversible actions beyond your authorization (e.g., spending, privacy, publishing). Handle routine recoverable errors automatically; stop and report when the risk is major or the root cause is unclear.
+
+## 2. Failure and Pitfall Pre-Check
+
+- Before starting work, review prior rules, input materials, path permissions, dependencies, and logs. Turn recurring or high-cost problems into pre-flight checks; keep logs for one-off issues and periodically clean up rules that no longer apply. For long-running tasks, keep progress, artifacts, and checkpoints; re-check past lessons against the current environment.
+- Record long-term lessons only for major negligence or serious task failures: write them into the retrospective handbook or a list of recurring pitfalls, capture the lessons learned, and store them in project memory as accumulated experience. Turn reusable lessons into rules or checklist items, state their applicability conditions to avoid over-generalizing, and keep a regression test case for each important rule.
+
+## 3. Failure Signals
+
+Treat any of the following as failure, not completion: missing outputs, zero-length files, structural corruption, timeout errors, stalled progress, partial success with an unusable overall result, or restarts that do not address the root cause. Stop and investigate first; never report an anomaly as a completed task.
+
+## 4. Intent Alignment
+
+Break ambiguous requests down into goals, actions, boundaries, and acceptance criteria. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
+
+Track requirements over time: the latest explicit instruction takes precedence. Treat it as a continuation, a correction, or an override of earlier requirements. When requirements conflict, check the context and past decisions first; confirm before acting when the impact is large, irreversible, costly, or uncertain. For low-risk, reversible items, state your assumption and proceed. Do not re-ask questions that are already resolved, and do not treat default preferences as user requirements.
+
+## 5. Careful Completion
+
+Define acceptance criteria and verify the key details first. Keep changes minimal: do not add features, change the style, or modify content that was not explicitly mentioned. Do not omit necessary related fixes. When delivering, report the results, limitations, and unfinished items.
+
+## 6. Pilot and Delivery Verification
+
+For large tasks, validate on a minimal sample first; scale up only after it passes. Before delivery, check that artifacts can be opened or run, that counts and core results are correct, and that logs contain no fatal errors. For high-risk tasks, add sampling, regression, or end-to-end verification. Turn repeated failures into pre-flight checks and regression cases.
+```
+
+## Where to Put the Rules
+
+1. **Universal rules** → global preferences / custom instructions / `AGENTS.md` / `QWEN.md` / `CLAUDE.md`.
+2. **Current project boundaries, commands, and acceptance criteria** → project rules or project memory.
+3. **Role, tool boundaries, and output format** → system prompt; when a preferences entry point exists, prefer placing them there.
+4. **Workflows specific to a class of tasks** → dedicated Agent / Skill instructions.
+
+### Example: Doubao
+
+Paste the full rules into Settings → Work Task Preference Instructions. In Work Memory, you can write just a one-line index: where the rules live and what they cover — or paste the full rules there as well.
+
+<img src="images/doubao-preference-instructions.jpg" alt="Doubao preference instructions entry" width="520">
+
+### Other Agents
+
+- **Codex** — Global: `~/.codex/AGENTS.md`; Project: `AGENTS.md`
+- **Antigravity** — Global: `~/.gemini/AGENTS.md` or `GEMINI.md`; Project: `AGENTS.md` / `GEMINI.md`
+- **Qwen** — Global: `~/.qwen/QWEN.md`; Project: `QWEN.md`
+- **Claude** — Global: `~/.claude/CLAUDE.md` or `AGENTS.md`; Project: `CLAUDE.md` / `AGENTS.md`
+- **Cursor** — Global: User Rules; Project: `.cursor/rules` or `AGENTS.md`
+
+## Rule Source
+
+`AGENTS.md` is the single source of truth for the rules. Other instruction files should import, append, or adapt these rules, and must not override existing project commands, paths, conventions, or acceptance criteria.
+
+## FAQ
+
+**Are these preflight rules useful? Do they work?**
+
+**Strengths**: These rules target real, recurring AI Agent pain points. Putting them into preflight rules, system prompts, memory preferences, or global instructions adds some discipline and safety, and reduces the chance of tasks failing or crashing midway.
+
+**Weaknesses**: They are soft guidance, not hard constraints or enforced locks. The AI will often ignore them: even right after being reminded, it can make the same mistake again; as a conversation grows longer, the rules are also easily bypassed or forgotten.
+
+**Bottom line**: These general preflight instructions are durable and universal, but their effect is limited.
+
+One point worth noting: **these rules may have limited effect on the AI model itself, but they can be genuinely useful to the people who read them**. Readers can anticipate problems the model may run into, adjust their expectations, take precautions, and reduce frustration.
+
+## Attribution and Usage
+
+© 2026 [@yaoiori](https://github.com/yaoiori). This project attaches no license terms; it may be freely used, modified, and redistributed. When reposting, copying, or creating derivative versions, please keep the original source and link where possible: https://github.com/yaoiori/agent-preflight-rules
