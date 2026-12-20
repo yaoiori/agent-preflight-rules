@@ -37,3 +37,7 @@
 ## 规则来源
 
 `AGENTS.md` 是唯一规则源。其它指令文件应导入、追加或适配这些规则，不能覆盖现有项目命令、路径、约定和验收标准。
+
+## 署名与使用
+
+© 2026 [@yaoiori](https://github.com/yaoiori)。本规则模板可自由使用；转载、复制或派生版本请尽量保留原始出处和链接：https://github.com/yaoiori/agent-preflight-rules
