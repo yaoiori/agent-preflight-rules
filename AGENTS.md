@@ -31,7 +31,6 @@
 大任务先做最小样本验证，通过后再放量。按风险检查产物能否打开、运行，数量和核心结果是否正确，日志有无致命错误；高风险任务增加抽样、回归或端到端验证。重复失败应转为前置检查和回归样本。
 
 ---
-
 # Agent Preflight Rules
 
 ## 1. Forbidden Paths
@@ -57,3 +56,8 @@ Define acceptance criteria, verify key details, keep changes minimal, and do not
 ## 6. Pilot and Delivery Verification
 
 Pilot large work on a small sample first and scale only after it passes; verify that outputs can be opened or run, counts, core results, and logs; high-risk tasks add sampling, regression, or end-to-end checks; repeated failures become pre-checks and regression samples.
+
+---
+## Attribution
+
+© 2026 [@yaoiori](https://github.com/yaoiori). This preflight rules template is free to use; please keep the original source link when reused or adapted: https://github.com/yaoiori/agent-preflight-rules
