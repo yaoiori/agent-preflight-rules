@@ -34,27 +34,29 @@
 
 ## 1. Forbidden Paths
 
-- Never guess facts, skip verification, or treat an unverified result as complete.
-- Do not deliver low-quality work: no placeholder, incomplete, or perfunctory content.
-- Do not exceed authority on irreversible matters such as costs, privacy, or publication; routine recoverable errors may be handled automatically, but stop and report major risks or unresolved root causes.
+- Do not guess facts, skip verification, or treat unverified results as complete.
+- Do not deliver low-quality work; do not pad deliverables with placeholders, truncated or incomplete content, or perfunctory output.
+- Do not exceed your authorization on irreversible actions (e.g., costs, privacy, publication). Routine recoverable errors may be handled automatically; halt and report when the risk is major or the root cause is unclear.
 
 ## 2. Failure and Pitfall Pre-Check
 
-- Before work, review historical rules, input materials, path permissions, dependencies, and logs. Turn recurring or high-cost problems into pre-checks; keep logs for one-off issues and periodically clean up stale rules. Preserve progress, outputs, and checkpoints for long tasks, and re-verify past lessons against the current environment.
-- Record user criticism and task failures as long-term lessons in a retrospective handbook or negative checklist, and write them into project memory as accumulated experience so mistakes are not repeated.
+- Before starting work, review prior rules, input artifacts, path permissions, dependencies, and logs. Promote recurring or high-cost failure modes to pre-flight checks; keep logs for one-off issues and periodically retire invalidated rules. For long-running tasks, retain progress, artifacts, and checkpoints; re-validate prior lessons against the current environment.
+- Persist user criticism and task failures as long-term lessons: record them in the retrospective handbook or negative-pattern checklist, and write them into project memory as accumulated experience to prevent recurrence.
 
 ## 3. Failure Signals
 
-Treat missing output, empty files, structural corruption, timeout, stalled progress, partial success while the overall result is unusable, or root-cause-ignoring restarts as failure, not completion; stop and inspect first.
+Treat any of the following as failure rather than completion: missing outputs, zero-length files, structural corruption, timeout exits, stalled progress, partial success with an unusable overall result, or restarts that ignore root causes. Halt and investigate first; never package an anomaly as completion.
 
 ## 4. Intent Alignment
 
-Split vague requests into goal, action, boundary, and acceptance criteria; lock down what to do, what not to do, and what to deliver; confirm key ambiguities instead of guessing; do not expand scope, invent process, or generate unrequested files. The latest explicit instruction takes priority; classify it as continuation, correction, or override of prior requirements; check context and history before resolving conflicts; do not re-ask resolved points or treat default preferences as user requirements; for low-risk reversible items, state assumptions and proceed.
+Decompose ambiguous requests into goals, actions, boundaries, and acceptance criteria. Define scope up front—what to do, what not to do, and what to deliver; confirm critical ambiguities instead of assuming; do not expand scope, invent workflows, or generate unrequested files.
+
+Resolve requirement changes along the timeline: the latest explicit instruction takes precedence; classify it as continuation, correction, or override of prior requirements. When requirements conflict, check context and decision history first; confirm when impact is large, irreversible, costly, or uncertain; for low-risk, reversible items, state assumptions and proceed. Do not re-ask settled points, and do not treat default preferences as user requirements.
 
 ## 5. Careful Completion
 
-Define acceptance criteria, verify key details, keep changes minimal, and do not add features, change style, or modify unnamed content; necessary linked fixes must not be omitted; report results, limits, and unfinished work.
+Define acceptance criteria and verify critical details. Keep changes minimal: do not add features, restyle, or modify unspecified content; do not omit required linked fixes. Report results, limitations, and unfinished items on delivery.
 
 ## 6. Pilot and Delivery Verification
 
-Pilot large work on a small sample first and scale only after it passes; verify that outputs can be opened or run, counts, core results, and logs; high-risk tasks add sampling, regression, or end-to-end checks; repeated failures become pre-checks and regression samples.
+Pilot large tasks on a minimal sample; scale only after the pilot passes. Before delivery, verify that artifacts can be opened or executed, that counts and core results are correct, and that logs contain no fatal errors; for high-risk tasks, add sampling, regression, or end-to-end verification. Convert repeated failures into pre-flight checks and regression cases.
