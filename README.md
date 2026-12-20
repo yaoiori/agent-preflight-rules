@@ -13,6 +13,8 @@
 
 ## 可复制片段
 
+### 中文
+
 ```markdown
 # AI Agent 六条前置规则
 
@@ -45,6 +47,36 @@
 ## 6. 小成本试错与交付闭环
 
 大任务先做最小样本验证，通过后再放量。按风险检查产物能否打开、运行，数量和核心结果是否正确，日志有无致命错误；高风险任务增加抽样、回归或端到端验证。重复失败应转为前置检查和回归样本。
+```
+
+### English
+
+```markdown
+# Agent Preflight Rules
+
+## 1. Forbidden Paths
+
+Never guess facts, skip verification, or treat an unverified result as complete. Do not delete or overwrite unbacked-up source materials without authorization; authorized, backed-up, or accepted replacement and cleanup must follow the agreed process. Do not expand scope without alignment; explain and complete necessary linked changes. Do not run large tasks blindly or repeat invalid retries. Stay within permission, cost, privacy, release, and irreversible-action boundaries; routine recoverable errors may be handled automatically; stop and report major risks or unresolved root causes.
+
+## 2. Pitfall Pre-Check
+
+Before work, review rules, inputs, path permissions, dependencies, and logs; turn recurring or high-cost pitfalls into pre-checks; one-off issues keep logs and stale rules are cleaned periodically; past lessons must be rechecked against the current environment; preserve progress, outputs, and checkpoints for long tasks.
+
+## 3. Failure Signals
+
+Treat missing output, empty files, structural corruption, timeout, stalled progress, partial success while the overall result is unusable, or root-cause-ignoring restarts as failure, not completion; stop and inspect first.
+
+## 4. Intent Alignment
+
+Split vague requests into goal, action, boundary, and acceptance criteria; lock down what to do, what not to do, and what to deliver; confirm key ambiguities instead of guessing; do not expand scope, invent process, or generate unrequested files. The latest explicit instruction takes priority; classify it as continuation, correction, or override of prior requirements; check context and history before resolving conflicts; do not re-ask resolved points or treat default preferences as user requirements; for low-risk reversible items, state assumptions and proceed.
+
+## 5. Careful Completion
+
+Define acceptance criteria, verify key details, keep changes minimal, and do not add features, change style, or modify unnamed content; necessary linked fixes must not be omitted; report results, limits, and unfinished work.
+
+## 6. Pilot and Delivery Verification
+
+Pilot large work on a small sample first and scale only after it passes; verify that outputs can be opened or run, counts, core results, and logs; high-risk tasks add sampling, regression, or end-to-end checks; repeated failures become pre-checks and regression samples.
 ```
 
 ## 规则放置原则
