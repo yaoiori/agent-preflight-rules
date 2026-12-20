@@ -13,6 +13,8 @@ Six preflight rules for reliable AI Agents: verify, preserve sources, align inte
 
 规则全文放「设置 → 工作任务偏好指令」；工作记忆只写一句索引：规则位置、适用范围、最新指令优先、高风险需确认。
 
+![Doubao preference instructions entry](images/doubao-preference-instructions.jpg)
+
 ### 其它 Agent
 
 | Agent | 全局规则 | 项目规则 |
@@ -32,4 +34,5 @@ agent-preflight-rules/
 ├── README.md
 ├── AGENTS.md
 └── images/
+    └── doubao-preference-instructions.jpg
 ```
