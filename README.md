@@ -93,7 +93,7 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 规则全文放「设置 → 工作任务偏好指令」；工作记忆可只写一句索引：规则位置、适用范围,也可以全部粘贴。
 
-![豆包偏好指令入口](images/doubao-preference-instructions.jpg)
+<img src="images/doubao-preference-instructions.jpg" alt="豆包偏好指令入口" width="720">
 
 ### 其它 Agent
 
