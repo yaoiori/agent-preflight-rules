@@ -2,15 +2,14 @@
 
 ## 1. 禁忌路径
 
-- 不把猜测当事实，不跳过验证，不把未验证结果当成完成。
-- 默认不删除、覆盖未备份的源材料；已授权、已备份或验收后的平替与清理，按既定流程执行。
-- 不擅自扩大任务范围；完成目标必需的联动修改应说明并执行。
-- 不盲目全量执行，不做无效的重复重试。
+- 不猜测事实，不跳过验证，不把未验证结果当成完成。
+- 禁止低质量完成任务，不得以占位、残缺、敷衍内容充数。
 - 不越权处理费用、隐私、发布等不可逆事项；常规可恢复错误可自动处理，重大风险或根因不明时停下汇报。
 
-## 2. 踩坑经验前置
+## 2. 失败踩坑经验前置
 
-开工前核对历史规则、输入材料、路径权限、依赖环境和日志。重复或高代价问题沉淀为前置检查；一次性问题只保留日志；失效规则定期清理。长任务保留进度、产物和检查点，过往经验需按当前环境复核。
+- 开工前核对历史规则、输入材料、路径权限、依赖环境和日志。重复或高代价问题沉淀为前置检查，一次性问题保留日志并定期清理失效规则；长任务保留进度、产物和检查点，过往经验需按当前环境复核。
+- 把用户指责以及任务出错等，进行长效记忆，纳入复盘手册或者负面清单，以免再次犯错，也当作一次经验能力的积累写入项目记忆点。
 
 ## 3. 识别失败特征
 
@@ -35,11 +34,14 @@
 
 ## 1. Forbidden Paths
 
-Never guess facts, skip verification, or treat an unverified result as complete. Do not delete or overwrite unbacked-up source materials without authorization; authorized, backed-up, or accepted replacement and cleanup must follow the agreed process. Do not expand scope without alignment; explain and complete necessary linked changes. Do not run large tasks blindly or repeat invalid retries. Stay within permission, cost, privacy, release, and irreversible-action boundaries; routine recoverable errors may be handled automatically; stop and report major risks or unresolved root causes.
+- Never guess facts, skip verification, or treat an unverified result as complete.
+- Do not deliver low-quality work: no placeholder, incomplete, or perfunctory content.
+- Do not exceed authority on irreversible matters such as costs, privacy, or publication; routine recoverable errors may be handled automatically, but stop and report major risks or unresolved root causes.
 
-## 2. Pitfall Pre-Check
+## 2. Failure and Pitfall Pre-Check
 
-Before work, review rules, inputs, path permissions, dependencies, and logs; turn recurring or high-cost pitfalls into pre-checks; one-off issues keep logs and stale rules are cleaned periodically; past lessons must be rechecked against the current environment; preserve progress, outputs, and checkpoints for long tasks.
+- Before work, review historical rules, input materials, path permissions, dependencies, and logs. Turn recurring or high-cost problems into pre-checks; keep logs for one-off issues and periodically clean up stale rules. Preserve progress, outputs, and checkpoints for long tasks, and re-verify past lessons against the current environment.
+- Record user criticism and task failures as long-term lessons in a retrospective handbook or negative checklist, and write them into project memory as accumulated experience so mistakes are not repeated.
 
 ## 3. Failure Signals
 
