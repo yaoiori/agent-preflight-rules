@@ -12,7 +12,7 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 ## 规则摘要
 
-1. **禁忌路径**：不猜测事实、不跳过验证、不覆盖未备份源材料、不擅自扩范围、不盲目重试。
+1. **禁忌路径**：不把猜测当事实、不跳过验证、不覆盖未备份源材料、不擅自扩范围、不盲目重试。
 2. **踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；长任务保留进度、产物和检查点。
 3. **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。
 4. **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。
@@ -27,7 +27,7 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 ## 1. 禁忌路径 / Forbidden Paths
 
-- 不猜测事实，不跳过验证，不把未验证结果当成完成。
+- 不把猜测当事实，不跳过验证，不把未验证结果当成完成。
 - 默认不删除、覆盖未备份的源材料；已授权、已备份或验收后的平替与清理，按既定流程执行。
 - 不擅自扩大任务范围；完成目标必需的联动修改应说明并执行。
 - 不盲目全量执行，不做无效的重复重试。
@@ -37,13 +37,13 @@ Never guess facts, skip verification, or treat an unverified result as complete.
 
 ## 2. 踩坑经验前置 / Pitfall Pre-Check
 
-开工前核对历史规则、输入材料、路径权限、依赖环境和日志。重复或高代价问题沉淀为前置检查，一次性问题保留日志并定期清理失效规则；长任务保留进度、产物和检查点，过往经验需按当前环境复核。
+开工前核对历史规则、输入材料、路径权限、依赖环境和日志。重复或高代价问题沉淀为前置检查；一次性问题只保留日志；失效规则定期清理。长任务保留进度、产物和检查点，过往经验需按当前环境复核。
 
 Before work, review rules, inputs, path permissions, dependencies, and logs; turn recurring or high-cost pitfalls into pre-checks; one-off issues keep logs and stale rules are cleaned periodically; past lessons must be rechecked against the current environment; preserve progress, outputs, and checkpoints for long tasks.
 
 ## 3. 识别失败特征 / Failure Signals
 
-出现无产物、空文件、结构损坏、超时退出、进程无进展、局部通过但整体不可用，或只重启却不处理根因时，先停止核查，不把异常包装成完成。
+出现无产物、空文件、结构损坏、超时退出、进程无进展、局部通过但整体不可用，或只重启却不处理根因时，先停下核查，不把异常包装成完成。
 
 Treat missing output, empty files, structural corruption, timeout, stalled progress, partial success while the overall result is unusable, or root-cause-ignoring restarts as failure, not completion; stop and inspect first.
 
