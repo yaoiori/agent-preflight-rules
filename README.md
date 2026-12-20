@@ -12,12 +12,18 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 ## 规则摘要
 
-1. **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。
-2. **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。
-3. **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。
-4. **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。
-5. **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。
-6. **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。
+1. **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。  
+   **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
+2. **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。  
+   **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
+3. **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。  
+   **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
+4. **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。  
+   **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
+5. **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。  
+   **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
+6. **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。  
+   **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 详情见 [AGENTS.md](AGENTS.md)。
 
 ## 可复制片段
