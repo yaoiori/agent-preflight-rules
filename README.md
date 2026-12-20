@@ -99,4 +99,4 @@ Pilot large work on a small sample first and scale only after it passes; verify 
 
 ## 署名与使用
 
-© 2026 [@yaoiori](https://github.com/yaoiori)。本规则模板可自由使用；转载、复制或派生版本请尽量保留原始出处和链接：https://github.com/yaoiori/agent-preflight-rules
+© 2026 [@yaoiori](https://github.com/yaoiori)。本项目未附加任何许可规则，可自由使用、修改、转载；转载、复制或派生版本请尽量保留原始出处和链接：https://github.com/yaoiori/agent-preflight-rules
