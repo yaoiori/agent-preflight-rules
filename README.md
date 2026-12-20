@@ -13,7 +13,7 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 ## 规则摘要
 
 1. **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。
-2. **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；把用户纠错和任务出错写入复盘与项目记忆。
+2. **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。
 3. **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。
 4. **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。
 5. **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。
@@ -38,10 +38,10 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 ## 2. 失败踩坑经验前置 / Failure and Pitfall Pre-Check
 
 - 开工前核对历史规则、输入材料、路径权限、依赖环境和日志。重复或高代价问题沉淀为前置检查，一次性问题保留日志并定期清理失效规则；长任务保留进度、产物和检查点，过往经验需按当前环境复核。
-- 把用户指责以及任务出错等，进行长效记忆，纳入复盘手册或者负面清单，以免再次犯错，也当作一次经验能力的积累写入项目记忆点。
+- 仅对重大过失以及任务严重出错，才纳入长效记忆：写入复盘手册或者负面清单，沉淀经验，并当作一次经验积累写入项目记忆。将可复用经验转化成规则或检查项，注明适用条件以避免错误泛化；对重要规则保留对应的回归测试案例。
 
 - Before starting work, review prior rules, input materials, path permissions, dependencies, and logs. Turn recurring or high-cost problems into pre-flight checks; keep logs for one-off issues and periodically clean up rules that no longer apply. For long-running tasks, keep progress, artifacts, and checkpoints; re-check past lessons against the current environment.
-- Record user criticism and task failures as long-term lessons: add them to the retrospective handbook or a list of recurring pitfalls, and write them into project memory as accumulated experience to avoid repeating the same mistakes.
+- Record long-term lessons only for major negligence or serious task failures: write them into the retrospective handbook or a list of recurring pitfalls, capture the lessons learned, and store them in project memory as accumulated experience. Turn reusable lessons into rules or checklist items, state their applicability conditions to avoid over-generalizing, and keep a regression test case for each important rule.
 
 ## 3. 识别失败特征 / Failure Signals
 
