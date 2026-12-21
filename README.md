@@ -1,10 +1,12 @@
-# AI Agent 六条前置规则
+<p align="center">
+  <img src="images/title-gradient.svg" alt="AI Agent 六条前置规则 · Six Preflight Rules for AI Agents" width="720">
+</p>
 
 <p align="center">
 <strong>简体中文</strong> · <a href="i18n/README.en.md">English</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a>
 </p>
 
-## 这套前置规则介绍
+## 🧭 这套前置规则介绍 · Why These Preflight Rules
 
 AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需求没对齐就开工、上下文略微冲突就绕进去、不达标但被说成完成、语义模糊导致误判。这些问题与使用哪个模型、处理什么任务关系不大，因此值得固定成一套通用前置约束。
 
@@ -14,23 +16,23 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 同时也不建议给 AI 设定过细的步骤和 SOP——它们会随模型进化和需求变化而失效。不必规定正确步骤，禁止错误的路径就够了；条条道路通罗马，Agent 会在 Vibe Engineering 的执行中自我调整，走向终点。
 
-## 规则摘要
+## 📋 规则摘要 · Rule Summary
 
-1. **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。  
+1. 🚫 **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。  
    **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
-2. **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。  
+2. 🗂️ **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。  
    **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
-3. **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。  
+3. 🔍 **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。  
    **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
-4. **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。  
+4. 🎯 **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。  
    **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
-5. **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。  
+5. ✅ **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。  
    **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
-6. **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。  
+6. 🧪 **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。  
    **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 详情见 [AGENTS.md](AGENTS.md)。
 
-## 可复制片段
+## 📄 可复制片段 · Copyable Snippet
 
 ```markdown
 # AI Agent 六条前置规则 / Agent Preflight Rules
@@ -82,20 +84,20 @@ Define acceptance criteria and verify the key details first. Keep changes minima
 For large tasks, validate on a minimal sample first; scale up only after it passes. Before delivery, check that artifacts can be opened or run, that counts and core results are correct, and that logs contain no fatal errors. For high-risk tasks, add sampling, regression, or end-to-end verification. Turn repeated failures into pre-flight checks and regression cases.
 ```
 
-## 规则放置原则
+## 📁 规则放置原则 · Where to Put the Rules
 
-1. **通用强制约束** → 全局偏好 / 自定义指令 / `AGENTS.md` / `QWEN.md` / `CLAUDE.md`。
-2. **当前项目边界、命令、验收标准** → 项目规则或项目记忆。
-3. **角色、工具边界、输出格式** → 系统提示词；有偏好入口时优先放偏好。
-4. **某类任务专用流程** → 专项 Agent / Skill 指令。
+1. 🌐 **通用强制约束** → 全局偏好 / 自定义指令 / `AGENTS.md` / `QWEN.md` / `CLAUDE.md`。
+2. 🧱 **当前项目边界、命令、验收标准** → 项目规则或项目记忆。
+3. 🎛️ **角色、工具边界、输出格式** → 系统提示词；有偏好入口时优先放偏好。
+4. 🧩 **某类任务专用流程** → 专项 Agent / Skill 指令。
 
-### 以豆包为例
+### 以豆包为例 · Example: Doubao
 
 规则全文放「设置 → 工作任务偏好指令」；工作记忆可只写一句索引：规则位置、适用范围,也可以全部粘贴。
 
 <img src="images/doubao-preference-instructions.jpg" alt="豆包偏好指令入口" width="520">
 
-### 其它 Agent
+### 其它 Agent · Other Agents
 
 - **Codex** — 全局：`~/.codex/AGENTS.md`；项目：`AGENTS.md`
 - **Antigravity** — 全局：`~/.gemini/AGENTS.md` 或 `GEMINI.md`；项目：`AGENTS.md` / `GEMINI.md`
@@ -103,23 +105,23 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 - **Claude** — 全局：`~/.claude/CLAUDE.md` 或 `AGENTS.md`；项目：`CLAUDE.md` / `AGENTS.md`
 - **Cursor** — 全局：User Rules；项目：`.cursor/rules` 或 `AGENTS.md`
 
-## 规则文件与适配
+## 📌 规则文件与适配 · Rule Files and Adaptation
 
 完整规则以 [`AGENTS.md`](AGENTS.md) 为准。其它指令文件可以导入、追加或按工具格式适配这些规则，但不应覆盖具体项目已有的命令、路径、约定和验收标准。
 
-## 常见问题
+## 💬 常见问题 · FAQ
 
-### 怎么一键安装到我的 AI Agent 办公工具？
+### 💡 怎么一键安装到我的 AI Agent 办公工具？ · How to install in one step?
 
-让 AI Agent 安装 [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoiori/agent-preflight-rules) 这个前置规则：优先写入全局指令或用户偏好；如果当前工具只支持项目规则，就写入当前项目的 `AGENTS.md`。
+👤 让 AI Agent 安装 [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoiori/agent-preflight-rules) 这个前置规则：优先写入全局指令或用户偏好；如果当前工具只支持项目规则，就写入当前项目的 `AGENTS.md`。
 
-### 安装时会覆盖我已有的规则吗？
+### 💡 安装时会覆盖我已有的规则吗？ · Will installation overwrite existing rules?
 
-不会覆盖。安装时只合并或追加，不删除原有规则；自身已有项目规则时，合并后可让 AI 自动去重并精简表达，内容并不是越多越好。
+👤 不会覆盖。安装时只合并或追加，不删除原有规则；自身已有项目规则时，合并后可让 AI 自动去重并精简表达，内容并不是越多越好。
 
-### 这些前置规则 / 指令 / 偏好设置好后如何生效？
+### 💡 这些前置规则 / 指令 / 偏好设置好后如何生效？ · How do preflight rules take effect?
 
-模型生成前作为上下文加载：
+👤 模型生成前作为上下文加载：
 
 - **全局指令或偏好**：新建对话、任务时默认带入，并通常在后续生成中继续作为参考。
 - **项目规则文件**：进入项目、启动 Agent 或访问相关文件时加载，例如 `AGENTS.md`。
@@ -127,14 +129,14 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 以豆包工作为例，「工作任务偏好指令」会在发起工作任务时默认读取。修改后建议新建任务验证。
 
-### 这些规则真的有用吗？
+### 💡 这些规则真的有用吗？ · Do these rules really help?
 
-- **作用**：这些规则针对 AI Agent 长期存在、反复出现的痛点。写入前置规则、系统提示词、记忆偏好或全局指令后，能提供一定规范性和安全性，减少部分任务出错或中途崩溃的概率。
+- 👤 **作用**：这些规则针对 AI Agent 长期存在、反复出现的痛点。写入前置规则、系统提示词、记忆偏好或全局指令后，能提供一定规范性和安全性，减少部分任务出错或中途崩溃的概率。
 - **局限**：它们本质上是软指令和行为指导，不是硬约束，也不是强制安全锁。即使刚提醒过，AI 仍可能重复犯错；对话变长后，规则也可能被绕过或淡忘。
 - **提示**：这类通用前置指令会有用，而且具有长期性和通用性，但效果依情况而定。
 
 不过还有一个值得注意的点：**这些规则对 AI 模型本身的作用可能有限，但对使用者会有实际帮助**。它能帮助人提前预判模型可能出现的问题，调整自我预期、做好防范，并减少使用过程中的负面情绪。
 
-## 署名与使用
+## 📎 署名与使用 · Attribution and Usage
 
 © 2026 [@yaoiori](https://github.com/yaoiori)。可自由使用，请保留署名 & [出处](https://github.com/yaoiori/agent-preflight-rules)。详见 [CC BY 4.0](LICENSE)。
