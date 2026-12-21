@@ -109,4 +109,4 @@ Agent에게 [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoi
 
 ## 저작권과 사용
 
-© 2026 [@yaoiori](https://github.com/yaoiori). 이 프로젝트에는 별도의 라이선스 조항이 추가되어 있지 않으며, 자유롭게 사용, 수정, 재배포할 수 있습니다. 재게시, 복사 또는 파생 버전을 만들 때는 가능하면 원본 출처와 링크를 남겨주세요: https://github.com/yaoiori/agent-preflight-rules
+© 2026 [@yaoiori](https://github.com/yaoiori). 이 프로젝트는 [CC BY 4.0](LICENSE) 라이선스를 따릅니다. 상업적 사용을 포함해 사용, 수정, 재배포 및 파생 작품 제작이 가능하며, 그 과정에서 저작자 표시와 [원본 프로젝트 출처](https://github.com/yaoiori/agent-preflight-rules)를 남겨주세요.
