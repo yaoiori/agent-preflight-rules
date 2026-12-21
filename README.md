@@ -1,7 +1,7 @@
 # AI Agent 六条前置规则
 
 <p align="center">
-<strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
+<strong>简体中文</strong> · <a href="i18n/README.en.md">English</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a>
 </p>
 
 ## 这套前置规则介绍

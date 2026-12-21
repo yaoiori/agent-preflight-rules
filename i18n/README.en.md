@@ -1,7 +1,7 @@
 # Six Preflight Rules for AI Agents
 
 <p align="center">
-<a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
+<a href="../README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
 ## Why These Preflight Rules
@@ -23,7 +23,7 @@ Overly detailed steps and SOPs are also not recommended. They go stale as models
 5. **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
 6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 
-See [AGENTS.md](AGENTS.md) for the full rules.
+See [AGENTS.md](../AGENTS.md) for the full rules.
 
 ## Copyable Snippet
 
@@ -71,7 +71,7 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 Paste the full rules into Settings → Work Task Preference Instructions. In Work Memory, you can write just a one-line index: where the rules live and what they cover — or paste the full rules there as well.
 
-<img src="images/doubao-preference-instructions.jpg" alt="Doubao preference instructions entry" width="520">
+<img src="../images/doubao-preference-instructions.jpg" alt="Doubao preference instructions entry" width="520">
 
 ### Other Agents
 
@@ -107,4 +107,4 @@ One point worth noting: **these rules may have limited effect on the AI model it
 
 ## Attribution and Usage
 
-© 2026 [@yaoiori](https://github.com/yaoiori). Free to use; please retain attribution and the [source](https://github.com/yaoiori/agent-preflight-rules). See [CC BY 4.0](LICENSE).
+© 2026 [@yaoiori](https://github.com/yaoiori). Free to use; please retain attribution and the [source](https://github.com/yaoiori/agent-preflight-rules). See [CC BY 4.0](../LICENSE).

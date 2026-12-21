@@ -1,7 +1,7 @@
 # AI Agent를 위한 6가지 사전 규칙
 
 <p align="center">
-<a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong>
+<a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong>
 </p>
 
 ## 이 사전 규칙을 소개하는 이유
@@ -23,7 +23,7 @@ AI에게 지나치게 세부적인 단계와 SOP를 설정하는 것도 권장�
 5. **꼼꼼한 마무리와 보고**: 인수 기준을 정하고 변경을 최소화하며, 명시적으로 요청되지 않은 내용을 수정하지 않고, 결과물 전달 시 결과, 제한 사항, 미완료 항목을 설명한다.
 6. **소규모 검증과 결과물 전달 전 검증**: 큰 작업은 먼저 최소 샘플로 검증한다. 결과물 전달 전 산출물이 열리고 실행되는지, 수량과 핵심 결과가 올바른지 확인하고, 반복된 실패를 사전 점검과 회귀 사례로 전환한다.
 
-전체 규칙은 [AGENTS.md](AGENTS.md)를 참고하세요.
+전체 규칙은 [AGENTS.md](../AGENTS.md)를 참고하세요.
 
 ## 복사 가능한 전문
 
@@ -71,7 +71,7 @@ AI에게 지나치게 세부적인 단계와 SOP를 설정하는 것도 권장�
 
 전체 규칙을 「설정 → 工作任务偏好指令(Work Task Preference Instructions)」에 붙여넣습니다. 작업 메모리에는 규칙 위치와 적용 범위를 가리키는 한 줄 색인만 작성하거나, 전체를 붙여넣을 수도 있습니다.
 
-<img src="images/doubao-preference-instructions.jpg" alt="Doubao 작업 선호 지시 설정 입구" width="520">
+<img src="../images/doubao-preference-instructions.jpg" alt="Doubao 작업 선호 지시 설정 입구" width="520">
 
 ### 기타 Agent
 
@@ -109,4 +109,4 @@ Agent에게 [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoi
 
 ## 저작권과 사용
 
-© 2026 [@yaoiori](https://github.com/yaoiori). 자유롭게 사용할 수 있으며, 저작자 표시와 [출처](https://github.com/yaoiori/agent-preflight-rules)를 남겨주세요. 자세한 내용은 [CC BY 4.0](LICENSE)을 참고하세요.
+© 2026 [@yaoiori](https://github.com/yaoiori). 자유롭게 사용할 수 있으며, 저작자 표시와 [출처](https://github.com/yaoiori/agent-preflight-rules)를 남겨주세요. 자세한 내용은 [CC BY 4.0](../LICENSE)을 참고하세요.

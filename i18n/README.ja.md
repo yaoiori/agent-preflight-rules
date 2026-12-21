@@ -1,7 +1,7 @@
 # AI Agent の6つの事前ルール
 
 <p align="center">
-<a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a>
+<a href="../README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a>
 </p>
 
 ## これらの事前ルールについて
@@ -23,7 +23,7 @@ AI Agent のミスは、同じ数か所で発生します。ソースファイ�
 5. **丁寧な仕上げと報告**: 受け入れ基準を定め、変更は最小限にし、明示的に指定されていない内容を変更せず、納品時に結果、制限、未完了項目を説明する。
 6. **小規模検証と納品前チェック**: 大きなタスクではまず最小サンプルを作る。納品前に成果物が開けるか・動くか、件数と主要結果が正しいかを確認し、失敗を事前チェックと回帰ケースに変える。
 
-全文は [AGENTS.md](AGENTS.md) を参照してください。
+全文は [AGENTS.md](../AGENTS.md) を参照してください。
 
 ## コピー可能な全文
 
@@ -71,7 +71,7 @@ AI Agent のミスは、同じ数か所で発生します。ソースファイ�
 
 ルール全文を「設定 → 工作任务偏好指令（Work Task Preference Instructions）」に貼り付けます。ワークメモリには、ルールの場所と適用範囲を示す1行のインデックスだけを書くことも、全文を貼り付けることもできます。
 
-<img src="images/doubao-preference-instructions.jpg" alt="Doubao の偏好指令設定入口" width="520">
+<img src="../images/doubao-preference-instructions.jpg" alt="Doubao の偏好指令設定入口" width="520">
 
 ### その他の Agent
 
@@ -109,4 +109,4 @@ Agent に [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoior
 
 ## 署名と利用
 
-© 2026 [@yaoiori](https://github.com/yaoiori)。自由に使用できます。署名と[出典](https://github.com/yaoiori/agent-preflight-rules)を残してください。詳細は [CC BY 4.0](LICENSE)。
+© 2026 [@yaoiori](https://github.com/yaoiori)。自由に使用できます。署名と[出典](https://github.com/yaoiori/agent-preflight-rules)を残してください。詳細は [CC BY 4.0](../LICENSE)。
