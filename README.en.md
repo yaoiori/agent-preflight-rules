@@ -87,6 +87,14 @@ Paste the full rules into Settings → Work Task Preference Instructions. In Wor
 
 ## FAQ
 
+**How do I install these rules in my AI Agent work tool in one step?**
+
+Ask your agent to install the preflight rules from [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoiori/agent-preflight-rules): write them to global instructions or user preferences first; if the current tool only supports project rules, write them into the project's `AGENTS.md`.
+
+**Will installation overwrite my existing rules?**
+
+No. Installation only merges or appends; it does not delete existing rules. If you already have project rules, let the AI deduplicate and tighten the merged content. More content is not necessarily better.
+
 **Are these preflight rules useful? Do they work?**
 
 **Strengths**: These rules target real, recurring AI Agent pain points. Putting them into preflight rules, system prompts, memory preferences, or global instructions adds some discipline and safety, and reduces the chance of tasks failing or crashing midway.
