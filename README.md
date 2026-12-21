@@ -97,13 +97,11 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 ### 其它 Agent
 
-| Agent | 全局规则 | 项目规则 |
-|---|---|---|
-| Codex | `~/.codex/AGENTS.md` | 项目 `AGENTS.md` |
-| Antigravity | `~/.gemini/AGENTS.md` 或 `GEMINI.md` | 项目 `AGENTS.md` / `GEMINI.md` |
-| Qwen | `~/.qwen/QWEN.md` | 项目 `QWEN.md` |
-| Claude | `~/.claude/CLAUDE.md` 或 `AGENTS.md` | 项目 `CLAUDE.md` / `AGENTS.md` |
-| Cursor | User Rules | `.cursor/rules` 或 `AGENTS.md` |
+- **Codex** — 全局：`~/.codex/AGENTS.md`；项目：`AGENTS.md`
+- **Antigravity** — 全局：`~/.gemini/AGENTS.md` 或 `GEMINI.md`；项目：`AGENTS.md` / `GEMINI.md`
+- **Qwen** — 全局：`~/.qwen/QWEN.md`；项目：`QWEN.md`
+- **Claude** — 全局：`~/.claude/CLAUDE.md` 或 `AGENTS.md`；项目：`CLAUDE.md` / `AGENTS.md`
+- **Cursor** — 全局：User Rules；项目：`.cursor/rules` 或 `AGENTS.md`
 
 ## 规则来源
 

@@ -4,6 +4,16 @@
 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
+## Why These Preflight Rules
+
+Many AI Agent mistakes happen in the same few places: source files get overwritten, work starts before the request is clear, a small context conflict sends the agent into a loop, weak output gets reported as done, and vague wording leads to wrong assumptions. These problems are not about which model you use or what task you run. They are worth fixing as a small set of universal preflight rules.
+
+More fundamentally, an AI is trained to produce a result. It tends to focus on giving an answer and can lose sight of what the user actually needs. When the user's latest instruction conflicts with earlier context, the model can swing to one side and ignore the other. In most cases there is a middle ground: slow down, align first, then continue. The faster it rushes to a result, the easier it is to go in circles and not find its way back.
+
+Model versions, ecosystems, and capabilities change quickly. Rules should stay general, not detailed, so they do not become outdated or degrade model performance later. Adjust rule boundaries based on how the model actually works. Take AI hallucination as an example: because the training target pushes the model to give an answer, it will piece something together and make it sound plausible even when no conclusion is needed.
+
+Overly detailed steps and SOPs are also not recommended. They go stale as models and requirements change. You do not need to prescribe the right steps; forbidding the wrong paths is enough. All roads lead to Rome, and the Agent will self-adjust during Vibe Engineering and reach the destination.
+
 ## Rule Summary
 
 1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
@@ -14,16 +24,6 @@
 6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 
 See [AGENTS.md](AGENTS.md) for the full rules.
-
-## Why These Preflight Rules
-
-Many AI Agent mistakes happen in the same few places: source files get overwritten, work starts before the request is clear, a small context conflict sends the agent into a loop, weak output gets reported as done, and vague wording leads to wrong assumptions. These problems are not about which model you use or what task you run. They are worth fixing as a small set of universal preflight rules.
-
-More fundamentally, an AI is trained to produce a result. It tends to focus on giving an answer and can lose sight of what the user actually needs. When the user's latest instruction conflicts with earlier context, the model can swing to one side and ignore the other. In most cases there is a middle ground: slow down, align first, then continue. The faster it rushes to a result, the easier it is to go in circles and not find its way back.
-
-Model versions, ecosystems, and capabilities change quickly. Rules should stay general, not detailed, so they do not become outdated or degrade model performance later. Adjust rule boundaries based on how the model actually works. Take AI hallucination as an example: because the training target pushes the model to give an answer, it will piece something together and make it sound plausible even when no conclusion is needed.
-
-Overly detailed steps and SOPs are also not recommended. They go stale as models and requirements change. You do not need to prescribe the right steps; forbidding the wrong paths is enough. All roads lead to Rome, and the Agent will self-adjust during Vibe Engineering and reach the destination.
 
 ## Copyable Snippet
 
