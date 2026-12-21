@@ -10,7 +10,7 @@ Many AI Agent mistakes happen in the same few places: source files get overwritt
 
 More fundamentally, an AI is trained to produce a result. It tends to focus on giving an answer and can lose sight of what the user actually needs. When the user's latest instruction conflicts with earlier context, the model can swing to one side and ignore the other. In most cases there is a middle ground: slow down, align first, then continue. The faster it rushes to a result, the easier it is to go in circles and not find its way back.
 
-Model versions, ecosystems, and capabilities change quickly. Rules should stay general, not detailed, so they do not become outdated or degrade model performance later. Adjust rule boundaries based on how the model actually works. Take AI hallucination as an example: because the training target pushes the model to give an answer, it will piece something together and make it sound plausible even when no conclusion is needed.
+Model versions, ecosystems, and capabilities change quickly. Rules should stay general, not detailed, so they do not become outdated or degrade model performance later. Adjust rule boundaries based on how the model actually works. Take AI hallucination as an example: some internal reward mechanisms force the model to give an answer (result); even when no conclusion is needed, it will piece something together and make it sound plausible.
 
 Overly detailed steps and SOPs are also not recommended. They go stale as models and requirements change. You do not need to prescribe the right steps; forbidding the wrong paths is enough. All roads lead to Rome, and the Agent will self-adjust during Vibe Engineering and reach the destination.
 
