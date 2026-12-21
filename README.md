@@ -109,6 +109,14 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 ## 也许你有疑问：这类前置规则有用吗？效果好吗？
 
+**怎么一键安装到我的 AI Agent 办公工具？**
+
+让 AI Agent 安装 [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoiori/agent-preflight-rules) 这个前置规则：优先写入全局指令或用户偏好；如果当前工具只支持项目规则，就写入当前项目的 `AGENTS.md`。
+
+**安装时会覆盖我已有的规则吗？**
+
+不会覆盖。安装时只合并或追加，不删除原有规则；自身已有项目规则时，合并后可让 AI 自动去重并精简表达，内容并不是越多越好。
+
 **优点**：这些规则针对的确实是 AI Agent 长期存在、反复出现的痛点，针砭时弊。把它们写进前置规则、系统提示词、记忆偏好或全局指令，能提供一定的规范性和安全性，也能减少部分任务出错或中途崩溃的概率。
 
 **缺点**：它们本质上是软指令和行为指导，不是硬约束，也不是强制安全锁。很多情况下 AI 并不会照做：明明刚提醒过，仍然会犯同样的错；对话一长，也容易被绕过或淡忘。
