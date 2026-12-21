@@ -4,6 +4,10 @@
 <a href="../README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
 </p>
 
+## Value & Solutions · Why It Matters
+
+AI Agents keep failing in the same repeatable spots. This small, reusable set of long-term preflight rules means: no guessing, no drifting, no fake completion. Paste it into `AGENTS.md`, a system prompt, or memory preferences; it works across models. Intent alignment, failure-signal detection, minimal changes, and delivery verification reduce these risks.
+
 ## Why These Preflight Rules
 
 Many AI Agent mistakes happen in the same few places: source files get overwritten, work starts before the request is clear, a small context conflict sends the agent into a loop, weak output gets reported as done, and vague wording leads to wrong assumptions. These problems are not about which model you use or what task you run. They are worth fixing as a small set of universal preflight rules.

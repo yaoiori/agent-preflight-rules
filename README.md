@@ -6,6 +6,10 @@
 <strong>简体中文</strong> · <a href="i18n/README.en.md">English</a> · <a href="i18n/README.ja.md">日本語</a> · <a href="i18n/README.ko.md">한국어</a>
 </p>
 
+## 价值作用 · Value & Solutions · Why It Matters
+
+解决AI Agent 总在几个固定地方出错高频翻车。一套小而可复用的长期 AI Agent 前置规则：不猜、不漂、不假完成，可粘贴到 `AGENTS.md`、系统提示或记忆偏好，跨模型可用。通过意图对齐、失败信号识别、最小改动和交付验证降低这类风险。
+
 ## 🧭 这套前置规则介绍 · Why These Preflight Rules
 
 AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需求没对齐就开工、上下文略微冲突就绕进去、不达标但被说成完成、语义模糊导致误判。这些问题与使用哪个模型、处理什么任务关系不大，因此值得固定成一套通用前置约束。
