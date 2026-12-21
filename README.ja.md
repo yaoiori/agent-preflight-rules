@@ -109,4 +109,4 @@ Agent に [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoior
 
 ## 署名と利用
 
-© 2026 [@yaoiori](https://github.com/yaoiori)。本プロジェクトは [CC BY 4.0](LICENSE) でライセンスされています。商用を含め、使用・改変・再配布・派生作品の作成が可能です。その際は署名と[元のプロジェクト出典](https://github.com/yaoiori/agent-preflight-rules)を残してください。
+© 2026 [@yaoiori](https://github.com/yaoiori)。自由に使用できます。署名と[出典](https://github.com/yaoiori/agent-preflight-rules)を残してください。詳細は [CC BY 4.0](LICENSE)。
