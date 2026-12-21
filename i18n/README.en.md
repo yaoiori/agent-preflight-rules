@@ -95,6 +95,16 @@ Ask your agent to install the preflight rules from [`github.com/yaoiori/agent-pr
 
 No. Installation only merges or appends; it does not delete existing rules. If you already have project rules, let the AI deduplicate and tighten the merged content. More content is not necessarily better.
 
+**How do these preflight rules, instructions, or preferences take effect after they are set?**
+
+They are loaded as context before the model generates:
+
+- **Global instructions or preferences**: included by default in new conversations and tasks, and usually remain available as reference in later generations.
+- **Project rule files**: loaded when entering a project, starting an Agent, or accessing relevant files, such as `AGENTS.md`.
+- **Dedicated agents, Skills, or knowledge bases**: take effect when the corresponding agent is selected, a skill is triggered, or a retrieval match is found.
+
+For Doubao Work, **Task preference instructions** are read by default when a work task is started. After changing them, start a new task to verify.
+
 **Are these preflight rules useful? Do they work?**
 
 **Strengths**: These rules target real, recurring AI Agent pain points. Putting them into preflight rules, system prompts, memory preferences, or global instructions adds some discipline and safety, and reduces the chance of tasks failing or crashing midway.
