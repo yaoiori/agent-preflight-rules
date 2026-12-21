@@ -81,21 +81,21 @@ Paste the full rules into Settings → Work Task Preference Instructions. In Wor
 - **Claude** — Global: `~/.claude/CLAUDE.md` or `AGENTS.md`; Project: `CLAUDE.md` / `AGENTS.md`
 - **Cursor** — Global: User Rules; Project: `.cursor/rules` or `AGENTS.md`
 
-## Rule Source
+## Rule Files and Adaptation
 
-`AGENTS.md` is the single source of truth for the rules. Other instruction files should import, append, or adapt these rules, and must not override existing project commands, paths, conventions, or acceptance criteria.
+The full rules are governed by [`AGENTS.md`](../AGENTS.md). Other instruction files may import, append, or adapt these rules for their tool format, but they must not override commands, paths, conventions, or acceptance criteria already established in a specific project.
 
 ## FAQ
 
-**How do I install these rules in my AI Agent work tool in one step?**
+### How do I install these rules in my AI Agent work tool in one step?
 
 Ask your agent to install the preflight rules from [`github.com/yaoiori/agent-preflight-rules`](https://github.com/yaoiori/agent-preflight-rules): write them to global instructions or user preferences first; if the current tool only supports project rules, write them into the project's `AGENTS.md`.
 
-**Will installation overwrite my existing rules?**
+### Will installation overwrite my existing rules?
 
 No. Installation only merges or appends; it does not delete existing rules. If you already have project rules, let the AI deduplicate and tighten the merged content. More content is not necessarily better.
 
-**How do these preflight rules, instructions, or preferences take effect after they are set?**
+### How do these preflight rules, instructions, or preferences take effect after they are set?
 
 They are loaded as context before the model generates:
 
@@ -105,15 +105,13 @@ They are loaded as context before the model generates:
 
 For Doubao Work, **Task preference instructions** are read by default when a work task is started. After changing them, start a new task to verify.
 
-**Are these preflight rules useful? Do they work?**
+### Do these rules really help?
 
-**Strengths**: These rules target real, recurring AI Agent pain points. Putting them into preflight rules, system prompts, memory preferences, or global instructions adds some discipline and safety, and reduces the chance of tasks failing or crashing midway.
+- **What they help with**: These rules target recurring AI Agent pain points. Written into preflight rules, system prompts, memory preferences, or global instructions, they add a degree of discipline and safety and can reduce failures or mid-task crashes.
+- **Limitations**: They are soft guidance, not hard constraints or enforced locks. The AI may repeat a mistake even after being reminded, and long conversations can cause the rules to be bypassed or forgotten.
+- **Note**: These general preflight instructions can be useful and remain broadly applicable over time, but their actual effect varies by situation.
 
-**Weaknesses**: They are soft guidance, not hard constraints or enforced locks. The AI will often ignore them: even right after being reminded, it can make the same mistake again; as a conversation grows longer, the rules are also easily bypassed or forgotten.
-
-**Bottom line**: These general preflight instructions are durable and universal, but their effect is limited.
-
-One point worth noting: **these rules may have limited effect on the AI model itself, but they can be genuinely useful to the people who read them**. Readers can anticipate problems the model may run into, adjust their expectations, take precautions, and reduce frustration.
+One point remains worth noting: **these rules may have limited effect on the model itself, but they can genuinely help the people using them**. They help readers anticipate likely problems, adjust their own expectations, prepare safeguards, and reduce negative emotions during use.
 
 ## Attribution and Usage
 
