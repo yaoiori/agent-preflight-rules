@@ -107,4 +107,4 @@ One point worth noting: **these rules may have limited effect on the AI model it
 
 ## Attribution and Usage
 
-© 2026 [@yaoiori](https://github.com/yaoiori). Licensed under [CC BY 4.0](LICENSE). You may use, modify, redistribute, and create derivative works, including for commercial purposes, with attribution and a link to the [original project](https://github.com/yaoiori/agent-preflight-rules).
+© 2026 [@yaoiori](https://github.com/yaoiori). Free to use; please retain attribution and the [source](https://github.com/yaoiori/agent-preflight-rules). See [CC BY 4.0](LICENSE).
