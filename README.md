@@ -88,7 +88,7 @@ Define acceptance criteria and verify the key details first. Keep changes minima
 For large tasks, validate on a minimal sample first; scale up only after it passes. Before delivery, check that artifacts can be opened or run, that counts and core results are correct, and that logs contain no fatal errors. For high-risk tasks, add sampling, regression, or end-to-end verification. Turn repeated failures into pre-flight checks and regression cases.
 ```
 
-## 📁 规则放置原则 · Where to Put the Rules
+## 📁 规则放置 · Where to Put the Rules
 
 1. 🌐 **通用强制约束** → 全局偏好 / 自定义指令 / `AGENTS.md` / `QWEN.md` / `CLAUDE.md`。
 2. 🧱 **当前项目边界、命令、验收标准** → 项目规则或项目记忆。
