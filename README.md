@@ -127,4 +127,4 @@ For large tasks, validate on a minimal sample first; scale up only after it pass
 
 ## 署名与使用
 
-© 2026 [@yaoiori](https://github.com/yaoiori)。本项目未附加任何许可规则，可自由使用、修改、转载；转载、复制或派生版本请尽量保留原始出处和链接：https://github.com/yaoiori/agent-preflight-rules
+© 2026 [@yaoiori](https://github.com/yaoiori)。本项目采用 [CC BY 4.0](LICENSE) 许可；使用、修改、转载或制作衍生版本（含商业用途）时，请保留署名及[原始项目出处](https://github.com/yaoiori/agent-preflight-rules)。
