@@ -23,7 +23,7 @@ Overly detailed steps and SOPs are also not recommended. They go stale as models
 1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver reasoning-/methodology-free low-quality work, reduce tasks to binary black-and-white judgments, or take irreversible actions beyond your authorization.
 2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
 3. **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
-4. **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
+4. **Intent Alignment**: First understand the user's need, interpret simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
 5. **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
 6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 
@@ -52,7 +52,7 @@ Treat any of the following as failure, not completion: missing outputs, zero-len
 
 ## 4. Intent Alignment
 
-Break ambiguous requests down into goals, actions, boundaries, and acceptance criteria. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
+For ambiguous requests, first understand the user's actual need, interpret the user's simplified instructions, analyze and convert them into engineering language, define an operable approach, align with the user's requirement, and recalibrate your own interpretation of the user's intent to improve accuracy. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
 
 Track requirements over time: the latest explicit instruction takes precedence. Treat it as a continuation, a correction, or an override of earlier requirements. When requirements conflict, check the context and past decisions first; confirm before acting when the impact is large, irreversible, costly, or uncertain. For low-risk, reversible items, state your assumption and proceed. Do not re-ask questions that are already resolved, and do not treat default preferences as user requirements.
 
