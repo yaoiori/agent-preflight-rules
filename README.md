@@ -22,8 +22,8 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 ## 📋 规则摘要 · Rule Summary
 
-1. 🚫 **禁忌路径**：不猜测事实、不跳过验证、禁止低质量完成、不越权处理不可逆事项。  
-   **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
+1. 🚫 **禁忌路径**：不猜测事实、不跳过验证；禁止无逻辑推演无方法论类的低质量完成、禁止非黑即白简化判断，不越权处理不可逆事项。  
+   **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver reasoning-/methodology-free low-quality work, reduce tasks to binary black-and-white judgments, or take irreversible actions beyond your authorization.
 2. 🗂️ **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；仅重大过失和严重出错写入复盘与项目记忆，并沉淀为规则或检查项。  
    **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
 3. 🔍 **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。  
@@ -44,11 +44,13 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 ## 1. 禁忌路径 / Forbidden Paths
 
 - 不猜测事实，不跳过验证，不把未验证结果当成完成。
-- 禁止低质量完成任务，不得以占位、残缺、敷衍内容充数。
+- 禁止无逻辑推演无方法论类的低质量方式完成任务，不得以占位、残缺、敷衍内容充数。
+- 禁止非黑即白似的简化处理任务，尽量往多面性去思考判断。
 - 不越权处理费用、隐私、发布等不可逆事项；常规可恢复错误可自动处理，重大风险或根因不明时停下汇报。
 
 - Do not treat guesses as facts, skip verification, or treat unverified results as complete.
-- Do not deliver low-quality work; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not complete tasks in a low-quality way without logical reasoning or methodology; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not simplify tasks through binary black-and-white thinking; reason and judge from multiple perspectives as much as possible.
 - Do not take irreversible actions beyond your authorization (e.g., spending, privacy, publishing). Handle routine recoverable errors automatically; stop and report when the risk is major or the root cause is unclear.
 
 ## 2. 失败踩坑经验前置 / Failure and Pitfall Pre-Check
