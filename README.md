@@ -28,8 +28,8 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
    **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
 3. 🔍 **识别失败特征**：无产物、空文件、损坏、超时、无进展、局部可用但整体不可用，都不能视为完成。  
    **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
-4. 🎯 **意图对齐**：先锁定目标、边界、验收标准和交付物；关键歧义先确认，不自行扩写、补流程或生成未要求文件。  
-   **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
+4. 🎯 **意图对齐**：先理解用户诉求，解析简化指令，转成工程化可操作方式并对齐需求，再校准自身意图判断；关键歧义先确认，不自行扩写、补流程或生成未要求文件。  
+   **Intent Alignment**: First understand the user's need, interpret simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
 5. ✅ **精细化完成**：明确验收标准，保持最小改动，不修改未点名内容，交付时说明结果、限制和未完成项。  
    **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
 6. 🧪 **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。  
@@ -69,11 +69,11 @@ Treat any of the following as failure, not completion: missing outputs, zero-len
 
 ## 4. 意图对齐 / Intent Alignment
 
-模糊需求先拆成目标、动作、边界和验收标准。先锁定“做什么、不做什么、交付成什么样”；关键歧义先确认，不自行扩写、补流程或生成未要求的文件。
+模糊需求应该先理解用户诉求，然后明白用户简化指令，先分析转换成工程化语言，明确化可操作方式，对齐用户的需求，然后再校准自身对用户的意图判断，以增加准确性。先锁定“做什么、不做什么、交付成什么样”；关键歧义先确认，不自行扩写、补流程或生成未要求的文件。
 
 结合需求时间线判断最新要求是延续、修正还是推翻旧需求，最新明确指令优先。需求矛盾时先查上下文和历史决策；影响大、不可逆、成本高或无法判断时再确认，低风险可逆事项可说明假设后执行。不重复追问已明确内容，也不把默认偏好当成用户要求。
 
-Break ambiguous requests down into goals, actions, boundaries, and acceptance criteria. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
+For ambiguous requests, first understand the user's actual need, interpret the user's simplified instructions, analyze and convert them into engineering language, define an operable approach, align with the user's requirement, and recalibrate your own interpretation of the user's intent to improve accuracy. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
 
 Track requirements over time: the latest explicit instruction takes precedence. Treat it as a continuation, a correction, or an override of earlier requirements. When requirements conflict, check the context and past decisions first; confirm before acting when the impact is large, irreversible, costly, or uncertain. For low-risk, reversible items, state your assumption and proceed. Do not re-ask questions that are already resolved, and do not treat default preferences as user requirements.
 
