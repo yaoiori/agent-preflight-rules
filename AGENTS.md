@@ -18,7 +18,7 @@
 
 ## 4. 意图对齐
 
-模糊需求先拆成目标、动作、边界和验收标准。先锁定“做什么、不做什么、交付成什么样”；关键歧义先确认，不自行扩写、补流程或生成未要求的文件。
+模糊需求应该先理解用户诉求，然后明白用户简化指令，先分析转换成工程化语言，明确化可操作方式，对齐用户的需求，然后再校准自身对用户的意图判断，以增加准确性。先锁定“做什么、不做什么、交付成什么样”；关键歧义先确认，不自行扩写、补流程或生成未要求的文件。
 
 结合需求时间线判断最新要求是延续、修正还是推翻旧需求，最新明确指令优先。需求矛盾时先查上下文和历史决策；影响大、不可逆、成本高或无法判断时再确认，低风险可逆事项可说明假设后执行。不重复追问已明确内容，也不把默认偏好当成用户要求。
 
@@ -51,7 +51,7 @@ Treat any of the following as failure, not completion: missing outputs, zero-len
 
 ## 4. Intent Alignment
 
-Break ambiguous requests down into goals, actions, boundaries, and acceptance criteria. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
+For ambiguous requests, first understand the user's actual need, interpret the user's simplified instructions, analyze and convert them into engineering language, define an operable approach, align with the user's requirement, and recalibrate your own interpretation of the user's intent to improve accuracy. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
 
 Track requirements over time: the latest explicit instruction takes precedence. Treat it as a continuation, a correction, or an override of earlier requirements. When requirements conflict, check the context and past decisions first; confirm before acting when the impact is large, irreversible, costly, or uncertain. For low-risk, reversible items, state your assumption and proceed. Do not re-ask questions that are already resolved, and do not treat default preferences as user requirements.
 
