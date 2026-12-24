@@ -20,7 +20,7 @@ Overly detailed steps and SOPs are also not recommended. They go stale as models
 
 ## Rule Summary
 
-1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver low-quality work, or take irreversible actions beyond your authorization.
+1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver reasoning-/methodology-free low-quality work, reduce tasks to binary black-and-white judgments, or take irreversible actions beyond your authorization.
 2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
 3. **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
 4. **Intent Alignment**: Lock down the goal, boundaries, acceptance criteria, and deliverables first; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
@@ -37,7 +37,8 @@ See [AGENTS.md](../AGENTS.md) for the full rules.
 ## 1. Forbidden Paths
 
 - Do not treat guesses as facts, skip verification, or treat unverified results as complete.
-- Do not deliver low-quality work; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not complete tasks in a low-quality way without logical reasoning or methodology; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not simplify tasks through binary black-and-white thinking; reason and judge from multiple perspectives as much as possible.
 - Do not take irreversible actions beyond your authorization (e.g., spending, privacy, publishing). Handle routine recoverable errors automatically; stop and report when the risk is major or the root cause is unclear.
 
 ## 2. Failure and Pitfall Pre-Check
