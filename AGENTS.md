@@ -3,7 +3,8 @@
 ## 1. 禁忌路径
 
 - 不猜测事实，不跳过验证，不把未验证结果当成完成。
-- 禁止低质量完成任务，不得以占位、残缺、敷衍内容充数。
+- 禁止无逻辑推演无方法论类的低质量方式完成任务，不得以占位、残缺、敷衍内容充数。
+- 禁止非黑即白似的简化处理任务，尽量往多面性去思考判断。
 - 不越权处理费用、隐私、发布等不可逆事项；常规可恢复错误可自动处理，重大风险或根因不明时停下汇报。
 
 ## 2. 失败踩坑经验前置
@@ -35,7 +36,8 @@
 ## 1. Forbidden Paths
 
 - Do not treat guesses as facts, skip verification, or treat unverified results as complete.
-- Do not deliver low-quality work; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not complete tasks in a low-quality way without logical reasoning or methodology; do not fill deliverables with placeholders, incomplete content, or perfunctory filler.
+- Do not simplify tasks through binary black-and-white thinking; reason and judge from multiple perspectives as much as possible.
 - Do not take irreversible actions beyond your authorization (e.g., spending, privacy, publishing). Handle routine recoverable errors automatically; stop and report when the risk is major or the root cause is unclear.
 
 ## 2. Failure and Pitfall Pre-Check
@@ -55,8 +57,8 @@ Track requirements over time: the latest explicit instruction takes precedence. 
 
 ## 5. Careful Completion
 
-Define acceptance criteria and verify the key details first. Keep changes minimal: do not add features, change the style, or modify content that was not explicitly mentioned. Do not omit necessary related fixes. When delivering, report the results, limitations, and unfinished items.
+Define acceptance criteria and verify the key details first. Keep changes minimal: do not add features, change style, or modify unnamed content; necessary linked fixes must not be omitted; report results, limits, and unfinished items.
 
 ## 6. Pilot and Delivery Verification
 
-For large tasks, validate on a minimal sample first; scale up only after it passes. Before delivery, check that artifacts can be opened or run, that counts and core results are correct, and that logs contain no fatal errors. For high-risk tasks, add sampling, regression, or end-to-end verification. Turn repeated failures into pre-flight checks and regression cases.
+For large tasks, validate on a minimal sample first and scale up only after it passes; before delivery, check that artifacts can be opened or run, counts, core results, and logs; high-risk tasks add sampling, regression, or end-to-end checks; repeated failures become pre-checks and regression samples.
