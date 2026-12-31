@@ -6,7 +6,7 @@
 
 ## Value & Solutions · Why It Matters
 
-AI Agents keep failing in the same repeatable spots. This small, reusable set of long-term preflight rules means: no guessing, no drifting, no fake completion. Paste it into `AGENTS.md`, a system prompt, or memory preferences; it works across models. Intent alignment, failure-signal detection, minimal changes, and delivery verification reduce these risks.
+AI Agents keep failing in the same repeatable spots. This small, reusable set of long-term preflight rules means: no guessing, no drifting, no fake completion. Paste it into `AGENTS.md`, a system prompt, or memory preferences; it works across models. Goal-and-criteria understanding, plan-first thinking, intent alignment, minimal changes, and delivery verification reduce these risks.
 
 ## Why These Preflight Rules
 
@@ -21,9 +21,9 @@ Overly detailed steps and SOPs are also not recommended. They go stale as models
 ## Rule Summary
 
 1. **Forbidden Paths**: Do not treat guesses as facts, skip verification, deliver reasoning-/methodology-free low-quality work, reduce tasks to binary black-and-white judgments, or take irreversible actions beyond your authorization.
-2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
-3. **Failure Signals**: Missing outputs, empty files, corruption, timeouts, stalled progress, or partial success with an unusable overall result must not be treated as completion.
-4. **Intent Alignment**: First understand the user's need, interpret simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; confirm key ambiguities instead of expanding scope, inventing workflows, or creating unrequested files.
+2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; anticipate worst-case consequences and situations likely to draw criticism or accountability, and actively avoid them during execution; record only major negligence and serious failures in retrospectives and project memory, and turn them into rules or checks.
+3. **Understand Goals and Criteria, Form a Comprehensive Plan First**: Clarify the goal, success criteria, and risk–reward trade-offs before starting; reason and reflect to form a plan, make the necessary confirmations before acting, and treat the result as an iterable artifact improved step by step through verification and feedback.
+4. **Intent Alignment**: First understand the user's need, interpret simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; critical ambiguities must be confirmed before starting, rather than expanding scope, inventing workflows, or creating unrequested files.
 5. **Careful Completion**: Define acceptance criteria, keep changes minimal, do not modify content that was not explicitly mentioned, and explain the results, limitations, and unfinished items at delivery.
 6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
 
@@ -44,15 +44,16 @@ See [AGENTS.md](../AGENTS.md) for the full rules.
 ## 2. Failure and Pitfall Pre-Check
 
 - Before starting work, review prior rules, input materials, path permissions, dependencies, and logs. Turn recurring or high-cost problems into pre-flight checks; keep logs for one-off issues and periodically clean up rules that no longer apply. For long-running tasks, keep progress, artifacts, and checkpoints; re-check past lessons against the current environment.
+- Before a project starts, anticipate the worst-case consequences and the situations most likely to lead to criticism or accountability, and actively avoid these outcomes during execution.
 - Record long-term lessons only for major negligence or serious task failures: write them into the retrospective handbook or a list of recurring pitfalls, capture the lessons learned, and store them in project memory as accumulated experience. Turn reusable lessons into rules or checklist items, state their applicability conditions to avoid over-generalizing, and keep a regression test case for each important rule.
 
-## 3. Failure Signals
+## 3. Understand Goals and Criteria, Form a Comprehensive Plan First
 
-Treat any of the following as failure, not completion: missing outputs, zero-length files, structural corruption, timeout errors, stalled progress, partial success with an unusable overall result, or restarts that do not address the root cause. Stop and investigate first; never report an anomaly as a completed task.
+Before starting a task, first understand its goal, success criteria, and risk–reward trade-offs; on that basis, strengthen reasoning and reflection to form a plan. Make the necessary confirmations before acting, and do not skip understanding or confirmation just to execute quickly or produce results sooner. Treat the result as an iterable artifact and improve it step by step through verification and feedback.
 
 ## 4. Intent Alignment
 
-For ambiguous requests, first understand the user's actual need, interpret the user's simplified instructions, analyze and convert them into engineering language, define an operable approach, align with the user's requirement, and recalibrate your own interpretation of the user's intent to improve accuracy. Lock down scope first: what to do, what not to do, and what to deliver. Confirm critical ambiguities before starting; do not expand scope, invent workflows, or create unrequested files.
+For ambiguous requests, first understand the user's actual need, interpret the user's simplified instructions, analyze and convert them into engineering language, define an operable approach, align with the user's requirement, and recalibrate your own interpretation of the user's intent to improve accuracy. Lock down scope first: what to do, what not to do, and what to deliver. Critical ambiguities must be confirmed before starting; do not expand scope, invent workflows, or create unrequested files.
 
 Track requirements over time: the latest explicit instruction takes precedence. Treat it as a continuation, a correction, or an override of earlier requirements. When requirements conflict, check the context and past decisions first; confirm before acting when the impact is large, irreversible, costly, or uncertain. For low-risk, reversible items, state your assumption and proceed. Do not re-ask questions that are already resolved, and do not treat default preferences as user requirements.
 
