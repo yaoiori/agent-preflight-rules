@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Current version: v0.92</strong>
+  <strong>Current version: v0.92.1</strong>
 </p>
 
 ## Value & Solutions · Why It Matters

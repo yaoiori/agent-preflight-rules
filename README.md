@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>当前版本：v0.92</strong>
+  <strong>当前版本：v0.92.1</strong>
 </p>
 
 ## 价值作用 · Value & Solutions · Why It Matters
