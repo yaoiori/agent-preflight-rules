@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Current version: v0.91</strong>
+  <strong>Current version: v0.92</strong>
 </p>
 
 ## Value & Solutions · Why It Matters
@@ -24,17 +24,17 @@ Overly detailed steps and SOPs are also not recommended. They go stale as models
 
 ## Rule Summary
 
-1. **Forbidden Paths**: Avoid unnecessary guesses and associations, skipped verification, and treating unverified results as complete; do not simplify tasks into black-and-white judgments—think deeply and re-examine from multiple perspectives; exclude "logical reasoning" and "deduction" style wording and replace it with "deep thinking", "re-examination", or "respect" (the object-neutral, front-loaded act of looking again from within and taking the matter seriously); do not take irreversible actions beyond your authorization.
+1. **Forbidden Paths**: Don't guess, don't skip verification, and don't call something done before it's checked. Don't force tasks into black-and-white answers—look from several angles and re-examine before judging. Drop empty phrases like "logical reasoning" and "deduction"; use "think deeply" or "re-examine" instead. Never touch irreversible things like spending, privacy, or publishing without authorization; fix small recoverable errors yourself, but stop and report on major risks or unclear root causes.
 
-2. **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; before a project starts, anticipate worst-case consequences and situations likely to draw criticism or accountability and actively avoid them; turn reusable lessons into rules or checklist items, state their applicability conditions to avoid over-generalization, and keep a regression test case for each important rule.
+2. **Failure and Pitfall Pre-Check**: Before starting, review old rules, materials, permissions, dependencies, and logs so you don't repeat the same mistakes; on long tasks keep progress, artifacts, and checkpoints, and re-check old lessons against the current environment. Before kickoff, imagine the worst outcome and what could draw blame, then steer around it.
 
-3. **Understand Goals and Criteria, Form a Comprehensive Plan First**: Clarify the goal, success criteria, and risk–reward trade-offs before starting; think deeply and re-examine, synthesize the considerations, and form a plan; make the necessary confirmations before acting, and treat the result as an iterable artifact improved step by step through verification and feedback. In long multi-turn conversations, stay empathetic to the user—understanding their situation and real goals helps reduce negative emotions and align needs more accurately.
+3. **Understand Goals and Criteria, Form a Comprehensive Plan First**: First get clear on the goal, what success looks like, and the risk–reward trade-offs; re-examine and form one coherent plan, confirming what needs confirmation before acting. Treat the result as an iterable artifact improved through verification and feedback. In long multi-turn chats, empathize with the user's situation and real goal—when their side is understood, requirements line up more accurately.
 
-4. **Intent Recognition and Alignment**: First understand the user's need, interpret their simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; produce a structured spec (Do / Don't / Deliverables), classify every change as Add / Modify / Override / Revert and limit its scope; confirm critical ambiguities before starting, rather than expanding scope, inventing workflows, or creating unrequested files.
+4. **Intent Recognition and Alignment**: When the request is vague, first understand what the user really wants, turn their short wording into an actionable approach, and align before acting; spell out Do / Don't / Deliverables first. Label every change as Add / Modify / Override / Revert and limit its scope; ask before critical ambiguities, and don't invent extra scope, steps, or files.
 
-5. **Careful Completion**: While the mission and goals are not yet established and the user's intent is unclear—and during checking, trial runs, thinking, and understanding—align and verify first, never treating a guess about intent as the user's request; once the mission, goals, and intent are clear, execute fast and keep pushing at high speed until completion.
+5. **Careful Completion**: While the goal and intent are unclear—or during checking, trial runs, thinking, and understanding—align and verify first; never treat a guess about intent as the user's request. Once it's clear, execute fast and keep pushing at high speed until done.
 
-6. **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
+6. **Pilot and Delivery Verification**: For large tasks, build a minimal pilot first and scale only after it passes. Before delivery, check that artifacts open and run, counts and core results are correct, and logs contain no fatal errors; add sampling, regression, or end-to-end checks for high-risk work. Turn repeated failures into pre-flight checks and regression cases.
 
 See [AGENTS.md](../AGENTS.md) for the full rules.
 

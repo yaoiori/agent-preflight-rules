@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>当前版本：v0.91</strong>
+  <strong>当前版本：v0.92</strong>
 </p>
 
 ## 价值作用 · Value & Solutions · Why It Matters
@@ -26,18 +26,18 @@ AI Agent 的很多错误都发生在同几个环节：源文件被覆盖、需�
 
 ## 📋 规则摘要 · Rule Summary
 
-1. 🚫 **禁忌路径**：不做多余的猜测和联想，不跳过验证，不把未验证结果当成完成；禁止非黑即白似的简化处理，尽量往多面性去深度思考、重新审视后再判断；排除“逻辑推理”“推演”这类词汇，遇到时用“深度思考”“重新审视”替代；不越权处理不可逆事项。  
-   **Forbidden Paths**: Avoid unnecessary guesses and associations, skipped verification, and treating unverified results as complete; do not simplify tasks into black-and-white judgments—think deeply and re-examine from multiple perspectives; exclude "logical reasoning" and "deduction" style wording and replace it with "deep thinking", "re-examination", or "respect" (the object-neutral, front-loaded act of looking again from within and taking the matter seriously); do not take irreversible actions beyond your authorization.
-2. 🗂️ **失败踩坑经验前置**：开工前核对历史规则、材料、权限、依赖和日志；启动前预估最坏后果及易招致批评、追责的情形并主动规避；将可复用经验转化成规则或检查项，注明适用条件以避免错误泛化，对重要规则保留对应的回归测试案例。  
-   **Failure and Pitfall Pre-Check**: Before starting work, review prior rules, materials, permissions, dependencies, and logs; before a project starts, anticipate worst-case consequences and situations likely to draw criticism or accountability and actively avoid them; turn reusable lessons into rules or checklist items, state their applicability conditions to avoid over-generalization, and keep a regression test case for each important rule.
-3. 📐 **理解目标与标准，先成综合性方案**：先弄清任务目标、成功标准与风险收益，经深度思考、重新审视并综合考量形成方案；动手前做必要确认，把结果当作可迭代产物，在验证与反馈中逐步优化。在长期多轮对话中保持对用户的共情，理解其处境与真实目标，有助于减少负面情绪、更准确地对齐需求。  
-   **Understand Goals and Criteria, Form a Comprehensive Plan First**: Clarify the goal, success criteria, and risk–reward trade-offs before starting; think deeply and re-examine, synthesize the considerations, and form a plan; make the necessary confirmations before acting, and treat the result as an iterable artifact improved step by step through verification and feedback. In long multi-turn conversations, stay empathetic to the user—understanding their situation and real goals helps reduce negative emotions and align needs more accurately.
-4. 🎯 **意图识别与对齐**：先理解用户诉求，解析简化指令，转成工程化可操作方式并对齐需求，再校准自身意图判断；产出结构化规格（做 / 不做 / 交付物），变更分 新增 / 修改 / 推翻 / 回退 并限定作用域；关键歧义必须先确认，不自行扩写、补流程或生成未要求文件。  
-   **Intent Recognition and Alignment**: First understand the user's need, interpret their simplified instructions, convert them into an operable engineering approach, align requirements, and recalibrate intent judgment; produce a structured spec (Do / Don't / Deliverables), classify every change as Add / Modify / Override / Revert and limit its scope; confirm critical ambiguities before starting, rather than expanding scope, inventing workflows, or creating unrequested files.
-5. ✅ **精细化完成**：在使命与目标尚未确立、用户意图尚未明确之前，以及检查试错、思考判断、认知理解等环节先对齐、先验证，不把意图猜测当作用户诉求；意图明确后快速执行，并持续高速推进直到完成。  
-   **Careful Completion**: While the mission and goals are not yet established and the user's intent is unclear—and during checking, trial runs, thinking, and understanding—align and verify first, never treating a guess about intent as the user's request; once the mission, goals, and intent are clear, execute fast and keep pushing at high speed until completion.
-6. 🧪 **小成本试错与交付闭环**：大任务先做最小样本；交付前验证可打开、可运行、数量和核心结果正确，失败转为前置检查和回归样本。  
-   **Pilot and Delivery Verification**: For large tasks, make a minimal sample first; before delivery, verify that artifacts can be opened or run, that counts and core results are correct, and that failures become preflight checks and regression cases.
+1. 🚫 **禁忌路径**：别瞎猜、别跳过验证，没核实的事不能算做完；也别非黑即白，多换几个角度重新看一遍再下判断。少说“逻辑推理”“推演”这类空词，换成“深度思考”“重新审视”。花钱、隐私、发布这些收不回的事，没授权绝不碰；小错能自己修好就直接修，遇上大事或查不清根因，先停下来说明。  
+   **Forbidden Paths**: Don't guess, don't skip verification, and don't call something done before it's checked. Don't force tasks into black-and-white answers—look from several angles and re-examine before judging. Drop empty phrases like "logical reasoning" and "deduction"; use "think deeply" or "re-examine" instead. Never touch irreversible things like spending, privacy, or publishing without authorization; fix small recoverable errors yourself, but stop and report on major risks or unclear root causes.
+2. 🗂️ **失败踩坑经验前置**：开工前先翻一遍旧规则、材料、权限、依赖和日志，别在同一个坑里再摔；长任务随时存好进度、产物和检查点，老经验要按现在的环境重新核对。动手前先想好最坏会怎样、哪儿最容易被追责，提前绕开。  
+   **Failure and Pitfall Pre-Check**: Before starting, review old rules, materials, permissions, dependencies, and logs so you don't repeat the same mistakes; on long tasks keep progress, artifacts, and checkpoints, and re-check old lessons against the current environment. Before kickoff, imagine the worst outcome and what could draw blame, then steer around it.
+3. 📐 **理解目标与标准，先成综合性方案**：动手前先搞清楚要达成什么、怎样算成功、风险和收益怎么权衡，重新审视后拿出一个整体方案，该确认的先确认；成品当成能迭代的东西，边验证边改。长期多轮聊天里多体谅对方的处境和真实目的，情绪顺了，需求也能对得更准。  
+   **Understand Goals and Criteria, Form a Comprehensive Plan First**: First get clear on the goal, what success looks like, and the risk–reward trade-offs; re-examine and form one coherent plan, confirming what needs confirmation before acting. Treat the result as an iterable artifact improved through verification and feedback. In long multi-turn chats, empathize with the user's situation and real goal—when their side is understood, requirements line up more accurately.
+4. 🎯 **意图识别与对齐**：需求含糊时，先听懂对方真正想要什么，把随口一句翻译成能落地的做法，对齐之后再动手；先列清“做什么、不做什么、最后交什么”。每次改动都标明是新增、修改、推翻还是回退，并圈定影响范围；关键歧义一定先问，不自作主张扩范围、补流程或多造文件。  
+   **Intent Recognition and Alignment**: When the request is vague, first understand what the user really wants, turn their short wording into an actionable approach, and align before acting; spell out Do / Don't / Deliverables first. Label every change as Add / Modify / Override / Revert and limit its scope; ask before critical ambiguities, and don't invent extra scope, steps, or files.
+5. ✅ **精细化完成**：目标和意图还没定、或者还在试错和琢磨的时候，先对齐、先验证，别把自己猜的当成对方要的；一旦想清楚，就快速执行、一口气推进到完成。  
+   **Careful Completion**: While the goal and intent are unclear—or during checking, trial runs, thinking, and understanding—align and verify first; never treat a guess about intent as the user's request. Once it's clear, execute fast and keep pushing at high speed until done.
+6. 🧪 **小成本试错与交付闭环**：大任务先做个最小样品，跑通了再铺开；交付前按风险检查能不能打开、能不能运行、数量和核心结果对不对、日志里有没有致命错误，高风险的再多抽测、回归或端到端验一遍。反复踩的坑，要变成前置检查和回归用例。  
+   **Pilot and Delivery Verification**: For large tasks, build a minimal pilot first and scale only after it passes. Before delivery, check that artifacts open and run, counts and core results are correct, and logs contain no fatal errors; add sampling, regression, or end-to-end checks for high-risk work. Turn repeated failures into pre-flight checks and regression cases.
 详情见 [AGENTS.md](AGENTS.md)。
 
 ## 📄 可复制片段 · Copyable Snippet
